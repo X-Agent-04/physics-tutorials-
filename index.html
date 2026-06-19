@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics Quiz</title>
+
+<link rel="stylesheet" href="style.css">
+ref
+<link h="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<nav>
+    <div class="logo">🚀 Physics - Quiz</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#simulator">Simulator</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+
+    <h1>
+        Learn Physics Visually
+    </h1>
+
+    <p>
+        Motion, Gravity, Force, Velocity,
+        Newton's Laws and much more.
+    </p>
+
+    <button onclick="scrollToTopics()">
+        Start Learning
+    </button>
+
+</section>
+
+<section id="topics">
+
+    <h2>Physics Topics</h2>
+
+    <div class="topic-grid">
+
+        <div class="topic-card"
+        onclick="openLesson('newton')">
+
+            <h3>Newton's Laws</h3>
+
+            <p>
+                Understand motion and force.
+            </p>
+
+        </div>
+
+        <div class="topic-card"
+        onclick="openLesson('velocity')">
+
+            <h3>Velocity</h3>
+
+            <p>
+                Learn speed with direction.
+            </p>
+
+        </div>
+
+        <div class="topic-card"
+        onclick="openLesson('gravity')">
+
+            <h3>Gravity</h3>
+
+            <p>
+                Why objects fall.
+            </p>
+
+        </div>
+
+        <div class="topic-card"
+        onclick="openLesson('friction')">
+
+            <h3>Friction</h3>
+
+            <p>
+                Force opposing motion.
+            </p>
+
+        </div>
+
+        <div class="topic-card"
+        onclick="openLesson('projectile')">
+
+            <h3>Projectile Motion</h3>
+
+            <p>
+                Launch and trajectory.
+            </p>
+
+        </div>
+
+        <div class="topic-card"
+        onclick="openLesson('force')">
+
+            <h3>Force</h3>
+
+            <p>
+                Pushes and pulls.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="lessonSection">
+
+    <div class="lesson-card">
+
+        <h2 id="lessonTitle">
+            Select a Topic
+        </h2>
+
+        <p id="lessonText">
+
+            Choose any topic above.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section id="simulator">
+
+    <h2>Motion Simulator</h2>
+
+    <p>
+        Change velocity and watch movement.
+    </p>
+
+    <input
+    type="range"
+    min="1"
+    max="20"
+    value="5"
+    id="speedSlider">
+
+    <h3>
+        Velocity:
+        <span id="speedValue">
+        5
+        </span>
+        m/s
+    </h3>
+
+    <div class="track">
+
+        <div id="car"></div>
+
+    </div>
+
+    <button onclick="startMotion()">
+        Start Simulation
+    </button>
+
+</section>
+
+<section>
+
+    <h2>Gravity Simulator</h2>
+
+    <p>
+        Watch gravity pull the object.
+    </p>
+
+    <div class="gravity-box">
+
+        <div id="ball"></div>
+
+    </div>
+
+    <button onclick="dropBall()">
+        Drop Object
+    </button>
+
+</section>
+
+<section id="quiz">
+
+    <h2>Physics IQ Challenge</h2>
+
+    <p>
+        50 Questions Physics Test
+    </p>
+
+    <div class="progress-container">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+    <p id="progressText">
+        Question 1 / 50
+    </p>
+
+    <div class="quiz-box">
+
+        <h3 id="question">
+            Loading...
+        </h3>
+
+        <div id="answers">
+
+        </div>
+
+        <button id="nextBtn">
+            Next Question
+        </button>
+
+    </div>
+
+</section>
+
+<section
+id="resultSection"
+class="hidden">
+
+    <h2>
+        Quiz Completed
+    </h2>
+
+    <h3 id="finalScore">
+    </h3>
+
+    <h2 id="rankTitle">
+    </h2>
+
+    <button
+    onclick="downloadCertificate()">
+
+        Download Certificate
+
+    </button>
+
+</section>
+
+<footer>
+
+    <h3>
+        PhysicsQuiz
+    </h3>
+
+    <p>
+        Interactive Physics Quiz Platform for someone who really need this Quiz test. 4
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
